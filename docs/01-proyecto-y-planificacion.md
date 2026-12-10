@@ -1,5 +1,7 @@
 # 01 · Proyecto y planificación
 
+**Elaborado por Alberto Getsemani Trejo Saucedo.**
+
 [Volver a FitPilot](../README.md)
 
 ## Introducción, problema y justificación
@@ -28,15 +30,16 @@ La dirección organiza el trabajo por entregables. Negocio estabiliza la ERS y d
 
 ### Equipo y responsabilidades
 
-| Integrante | Rol oficial | Responsabilidad asignada |
-|---|---|---|
-| Alberto Getsemani Trejo Saucedo | Project Manager | Liderazgo, alcance, gobierno, costos, cronograma, integración y cierre. |
-| Saul Ernesto Sanchez Lopez | Full Stack Developer | Arquitectura conceptual, evaluación de alternativas, datos, IA y manuales técnicos. |
-| Axel Espinoza Blanco | Diseñador UX/UI | Investigación, identidad, sistema de diseño, visuales, prototipo y manual de usuario. |
-| Aozmar Azael Garcia Candela | Product Owner | Mercado, definición de producto, MVP, ERS, priorización y trazabilidad. |
-| Felix | Responsable de calidad, riesgos y seguridad | Riesgos, controles, privacidad, auditorías y estrategia de pruebas. |
+| Integrante | Documento elaborado |
+| --- | --- |
+| Alberto Getsemani Trejo Saucedo | 01 · Proyecto y planificación |
+| Aozmar Azael Garcia Candela | 02 · Análisis y requerimientos |
+| Saul Ernesto Sanchez Lopez | 03 · Diseño y arquitectura |
+| David Jonatan Castañeda Valenzuela | 04 · Seguridad, calidad y pruebas |
+| Axel Espinoza Blanco | 05 · Manual de usuario |
+| Felix Gael | 06 · Manual técnico |
 
-Las funciones son asignaciones propuestas. Product Owner coordina la secuencia de valor. Full Stack Developer es responsable técnico del diseño conceptual. Los cinco roles participan en las revisiones transversales según la matriz RACI. Los roles del equipo son independientes de los permisos de usuario descritos en seguridad. El material documental se elaboró con asistencia de herramientas.
+Las matrices del anexo conservan los roles de planificación del expediente original.
 
 Los hitos de referencia son D15 para la especificación, D34 para el artefacto visual y D46 para verificación y entrega. Los días hábiles son relativos a D0. La presentación ejecutiva registra un presupuesto base documental de 203 665 MXN como escenario de planificación. La viabilidad técnica del diseño depende de validar contratos y degradación. La viabilidad económica del producto depende de demanda y costos de uso. La viabilidad operativa depende de hábitos de registro, soporte y validaciones especializadas.
 
@@ -81,7 +84,7 @@ El cierre v0.1 registra un expediente elaborado y pendiente de aceptación forma
 
 #### 1. Resumen ejecutivo
 
-FitPilot propone una experiencia móvil que presenta estimaciones de energía de mantenimiento, organiza una semana de entrenamiento y explica ajustes según registros cotidianos. La persona revisa y decide los cambios. La entrega autorizada por el encargo es un expediente conceptual anterior a cualquier implementación. La gerencia documental corresponde a Alberto Getsemani Trejo Saucedo, con propuesta de revisión funcional de Aozmar Azael Garcia Candela y revisión de calidad de Felix. La autoridad formal de patrocinio y aceptación requiere confirmación.
+FitPilot propone una experiencia móvil que presenta estimaciones de energía de mantenimiento, organiza una semana de entrenamiento y explica ajustes según registros cotidianos. La persona revisa y decide los cambios. La entrega autorizada por el encargo es un expediente conceptual anterior a cualquier implementación. La gerencia documental corresponde a Alberto Getsemani Trejo Saucedo, con propuesta de revisión funcional de Aozmar Azael Garcia Candela y revisión de calidad de Felix Gael. La autoridad formal de patrocinio y aceptación requiere confirmación.
 
 #### 2. Antecedentes, problema y justificación
 
@@ -139,7 +142,7 @@ Factores críticos son una fuente maestra, aceptación medible, roles claros, l�
 
 #### 9. Stakeholders y autoridad
 
-Gestionar de cerca a Alberto, Aozmar y Felix por su incidencia en alcance, valor y calidad. Involucrar a Saul y Axel en decisiones que dependan de diseño técnico y visual. Considerar a usuarios objetivo como perfil de investigación eventual. Toda asesoría externa se presenta como relación futura por confirmar. Consultar DOC-030 Stakeholders para el mapa propuesto.
+Gestionar de cerca a Alberto, Aozmar y Felix Gael por su incidencia en alcance, valor y calidad. Involucrar a Saul y Axel en decisiones que dependan de diseño técnico y visual. Considerar a usuarios objetivo como perfil de investigación eventual. Toda asesoría externa se presenta como relación futura por confirmar. Consultar DOC-030 Stakeholders para el mapa propuesto.
 
 Para una aceptación formal, el acta definitiva debe indicar persona facultada, alcance de la decisión, evidencia y fecha. Estado actual de constitución documental: propuesta elaborada. Estado de aprobación: pendiente de validación. Esta asignación no registra firmas ni trabajo personalmente realizado.
 
@@ -270,7 +273,7 @@ v0.1 · 9 de diciembre de 2026 · Emisión inicial para revisión. Elaboración 
 
 *Responsable asignado   Alberto Getsemani Trejo Saucedo*
 
-*Revisión propuesta   Felix*
+*Revisión propuesta   Felix Gael*
 
 *Elaboración material asistida. Aprobación formal pendiente de validación.*
 
@@ -302,15 +305,15 @@ El escenario suma 506 horas teóricas. Con las tres tasas de referencia y reserv
 
 #### 5. Calidad, stakeholders y comunicación
 
-Una entrega pasa a revisión con IDs, una vista legible y relación con la línea base. Felix registra la evidencia documental y escala bloqueos que impliquen seguridad, privacidad o ausencia de trazabilidad crítica. El responsable del contenido corrige y deja evidencia. El índice separa disponibilidad de aprobación y las revisiones requieren fuente verificable.
+Una entrega pasa a revisión con IDs, una vista legible y relación con la línea base. Felix Gael registra la evidencia documental y escala bloqueos que impliquen seguridad, privacidad o ausencia de trazabilidad crítica. El responsable del contenido corrige y deja evidencia. El índice separa disponibilidad de aprobación y las revisiones requieren fuente verificable.
 
 Alberto mantiene el registro de expectativas y comunicaciones. En ciclos documentales sugeridos se distribuye un estado corto con productos, bloqueos y cambios que requieren decisión. Los grupos externos se consideran sujetos de futura validación. Las invitaciones, entrevistas y comunicaciones no forman parte de las actividades realizadas.
 
 #### 6. Riesgos, cambios y configuración
 
-Priorizar los riesgos por exposición y relación con objetivos. Si un hallazgo de datos o seguridad afecta la ERS o un estado visual, elevarlo a Felix y al responsable del entregable y suspender la consolidación del elemento hasta corregirlo o declarar su estado. Revisar los riesgos residuales en hitos de ERS, visual y cierre. DOC-006 es el registro especializado.
+Priorizar los riesgos por exposición y relación con objetivos. Si un hallazgo de datos o seguridad afecta la ERS o un estado visual, elevarlo a Felix Gael y al responsable del entregable y suspender la consolidación del elemento hasta corregirlo o declarar su estado. Revisar los riesgos residuales en hitos de ERS, visual y cierre. DOC-006 es el registro especializado.
 
-Para un cambio, capturar ID, origen, distinción entre alcance documental y producto, alternativas e impacto en requisitos, riesgos, interfaces, datos, pruebas y duración. Alberto evalúa el alcance con Aozmar, Saul, Axel o Felix según su dominio. Sin autoridad formal confirmada, marcar como propuesta y registrar efecto previsto. Una corrección editorial sin cambio semántico actualiza versión e índice sin reproducir todo el expediente. Las evidencias obsoletas se identifican con su reemplazo.
+Para un cambio, capturar ID, origen, distinción entre alcance documental y producto, alternativas e impacto en requisitos, riesgos, interfaces, datos, pruebas y duración. Alberto evalúa el alcance con Aozmar, Saul, Axel o Felix Gael según su dominio. Sin autoridad formal confirmada, marcar como propuesta y registrar efecto previsto. Una corrección editorial sin cambio semántico actualiza versión e índice sin reproducir todo el expediente. Las evidencias obsoletas se identifican con su reemplazo.
 
 #### 7. Incidencias y escalamiento
 
@@ -342,7 +345,7 @@ Los anexos DOC-031 y DOC-032 documentan EDT, cronograma, viabilidad y dependenci
 | --- | --- |
 | Versión y fecha | 1.0 · 9 de diciembre de 2026 |
 | Estado | Elaborado · pendiente de validación |
-| Responsable asignado | Felix |
+| Responsable asignado | Felix Gael |
 | Revisión propuesta | Alberto Getsemani Trejo Saucedo |
 | Autoría material | Asistencia documental de Codex |
 | Historial | 1.0 · Emisión del expediente conceptual |
@@ -351,7 +354,7 @@ Los anexos DOC-031 y DOC-032 documentan EDT, cronograma, viabilidad y dependenci
 
 El registro valora riesgos del expediente documental y riesgos proyectados de una eventual implementación. Las puntuaciones de v1.0 son juicios cualitativos propuestos. El expediente no implica operación ni recolección de datos de usuarios.
 
-Alberto coordinaría la decisión y el escalamiento de riesgos documentales. Felix mantendría el registro y revisaría seguridad, privacidad, IA y calidad. Cada responsable asignado vigilaría los disparadores de su fila. Las personas asignadas conservan los roles oficiales del proyecto.
+Alberto coordinaría la decisión y el escalamiento de riesgos documentales. Felix Gael mantendría el registro y revisaría seguridad, privacidad, IA y calidad. Cada responsable asignado vigilaría los disparadores de su fila. Las personas asignadas conservan los roles oficiales del proyecto.
 
 #### 02  Valoración y umbrales
 
@@ -377,7 +380,7 @@ Responsable propuesto. Saul Ernesto Sanchez Lopez. Resultado inicial. 20. Dispar
 
 #### RSK-002 · Salud y entrenamiento
 
-Responsable propuesto. Felix. Resultado inicial. 20. Disparador. Suspender el recorrido afectado, retirar propuesta y abrir revisión de salvaguardas.. Prevención. Una señal crítica produce rutina personalizada Contingencia. Antes de evaluar piloto Hito. 1.
+Responsable propuesto. Felix Gael. Resultado inicial. 20. Disparador. Suspender el recorrido afectado, retirar propuesta y abrir revisión de salvaguardas.. Prevención. Una señal crítica produce rutina personalizada Contingencia. Antes de evaluar piloto Hito. 1.
 
 #### RSK-003 · IA y errores de respuesta
 
@@ -385,7 +388,7 @@ Responsable propuesto. Saul Ernesto Sanchez Lopez. Resultado inicial. 20. Dispar
 
 #### RSK-004 · Privacidad
 
-Responsable propuesto. Felix. Resultado inicial. 20. Disparador. Detener transferencia, investigar alcance, revocar accesos y activar respuesta de privacidad.. Prevención. Un lote de revisión detecta contenido sensible fuera de finalidad Contingencia. Antes de conectar proveedor Hito. 1.
+Responsable propuesto. Felix Gael. Resultado inicial. 20. Disparador. Detener transferencia, investigar alcance, revocar accesos y activar respuesta de privacidad.. Prevención. Un lote de revisión detecta contenido sensible fuera de finalidad Contingencia. Antes de conectar proveedor Hito. 1.
 
 #### RSK-005 · Seguridad de accesos
 
@@ -393,7 +396,7 @@ Responsable propuesto. Saul Ernesto Sanchez Lopez. Resultado inicial. 20. Dispar
 
 #### 04  Seguimiento, escalamiento y cierre
 
-En cada hito, comprobar el estado de prevención, revisar indicadores y actualizar exposición. Ante un disparador, enlazar la incidencia sin borrar la fila de riesgo. Felix registra la evidencia y propone medidas. Alberto decide sobre alcance e hitos de documentación. El responsable técnico evalúa dependencias y aplicación eventual.
+En cada hito, comprobar el estado de prevención, revisar indicadores y actualizar exposición. Ante un disparador, enlazar la incidencia sin borrar la fila de riesgo. Felix Gael registra la evidencia y propone medidas. Alberto decide sobre alcance e hitos de documentación. El responsable técnico evalúa dependencias y aplicación eventual.
 
 Ante riesgo de seguridad clínica, privacidad o acceso, detener la capacidad afectada y preservar evidencia mínima. Una decisión de reactivación futura requiere revisión competente del área y evidencia del control. Un riesgo documental crítico suspende la entrega afectada hasta corregirla o registrar su limitación.
 
@@ -413,7 +416,7 @@ Documentos relacionados. DOC-004, DOC-012, modelo de datos y fase de seguridad. 
 
 DOC-023  ·  v0.1  ·  9 de diciembre de 2026  
 Responsabilidad propuesta · Alberto Getsemani Trejo Saucedo  
-Revisión propuesta · Felix  
+Revisión propuesta · Felix Gael  
 Estado · Elaborado · pendiente de validación
 
 #### Resumen ejecutivo
@@ -457,8 +460,8 @@ Se fijó una cadena de IDs antes de integrar capítulos. Esto permitió enlazar 
 
 | Pendiente | Responsable propuesto | Criterio de resolución |
 | --- | --- | --- |
-| Mercado, público y tratamiento de datos | Aozmar Azael Garcia Candela y Felix | Confirmar México y elegibilidad 18+. Definir responsable del tratamiento y validar norma, aviso, consentimiento, tiempos y transferencias. |
-| Método energético y seguridad deportiva | Saul Ernesto Sanchez Lopez con Felix | Revisión especializada de método, inclusividad, criterios de abstención, actividad, catálogo y seguridad de mensajes. |
+| Mercado, público y tratamiento de datos | Aozmar Azael Garcia Candela y Felix Gael | Confirmar México y elegibilidad 18+. Definir responsable del tratamiento y validar norma, aviso, consentimiento, tiempos y transferencias. |
+| Método energético y seguridad deportiva | Saul Ernesto Sanchez Lopez con Felix Gael | Revisión especializada de método, inclusividad, criterios de abstención, actividad, catálogo y seguridad de mensajes. |
 | Validación UX | Axel Espinoza Blanco | Contrastar supuestos, recorridos y accesibilidad con personas y dispositivos; documentar evidencia real. |
 | Fuente nativa en Figma | Axel Espinoza Blanco | Abrir una sesión con permisos de edición y reconstruir o importar siguiendo el inventario. Comprobar componentes y conexiones nativas. |
 | Aceptación documental | Alberto Getsemani Trejo Saucedo | Recabar revisión por fase, resolver observaciones e identificar aceptación real con fecha y versión. |
@@ -466,7 +469,7 @@ Se fijó una cadena de IDs antes de integrar capítulos. Esto permitió enlazar 
 
 #### Propuesta de aceptación y acta de cierre
 
-Fecha de emisión del corte: 9 de diciembre de 2026. Expediente: FitPilot, v0.1, índice maestro e inventario adjuntos. Responsable de coordinación propuesto: Alberto Getsemani Trejo Saucedo. Revisiones por especialidad propuestas: Aozmar Azael Garcia Candela, Saul Ernesto Sanchez Lopez, Axel Espinoza Blanco y Felix.
+Fecha de emisión del corte: 9 de diciembre de 2026. Expediente: FitPilot, v0.1, índice maestro e inventario adjuntos. Responsable de coordinación propuesto: Alberto Getsemani Trejo Saucedo. Revisiones por especialidad propuestas: Aozmar Azael Garcia Candela, Saul Ernesto Sanchez Lopez, Axel Espinoza Blanco y Felix Gael.
 
 Acuerdo propuesto: recibir el expediente para revisión, comprobar criterios del DOC-001 y registrar observaciones con identificador, responsable y evidencia. Una aceptación futura deberá identificar versión, fecha, decisión y limitaciones expresamente aceptadas. Estado de aceptación al corte: pendiente. Estado de cierre formal: pendiente de validación del equipo. Las decisiones técnicas y los supuestos siguen abiertos según su registro.
 
@@ -492,7 +495,7 @@ Libro original.
 | STK-002 | Saul Ernesto Sanchez Lopez | Interno · Full Stack Developer | 4 | 5 | Arquitectura, IA, datos e integración conceptual | Gestionar de cerca | Revisión de decisiones y dependencias técnicas en entregas de diseño. |
 | STK-003 | Axel Espinoza Blanco | Interno · Diseñador UX/UI | 4 | 5 | Experiencia, sistema de diseño, prototipo y manual | Gestionar de cerca | Revisión de recorridos en la consolidación visual y el manual de usuario. |
 | STK-004 | Aozmar Azael Garcia Candela | Interno · Product Owner | 5 | 5 | Propuesta de valor, MVP y funcionalidad | Gestionar de cerca | Validación funcional propuesta al cerrar la ERS o modificar alcance. |
-| STK-005 | Felix | Interno · Calidad, riesgos y seguridad | 5 | 5 | Calidad, tratamiento de riesgos, privacidad y seguridad | Gestionar de cerca | Informar y escalar hallazgos críticos al detectarlos. |
+| STK-005 | Felix Gael | Interno · Calidad, riesgos y seguridad | 5 | 5 | Calidad, tratamiento de riesgos, privacidad y seguridad | Gestionar de cerca | Informar y escalar hallazgos críticos al detectarlos. |
 | STK-006 | Personas usuarias objetivo | Externo · Grupo hipotético | 2 | 5 | Uso comprensible, control de datos y confianza | Mantener informado | Consulta de investigación eventual previa selección de participantes. |
 | STK-007 | Asesoría jurídica y de salud | Externo · Participación futura por confirmar | 4 | 3 | Tratamiento de datos y límites de orientación | Mantener satisfecho | Validación futura de mercado, privacidad y estimación. No contratada. |
 | STK-008 | Autoridad de aceptación documental | Externo al equipo · Sin identidad confirmada | 5 | 5 | Aceptar expediente o solicitar correcciones | Gestionar de cerca | Proponer decisión al cierre cuando la autoridad se haya identificado. |
@@ -557,16 +560,16 @@ Libro original.
 | EDT-003 | 1.1.3 | Gobierno y definición | Investigación y negocio | Aozmar Azael Garcia Candela | 5 | 36 | EDT-002 | 5 | 10 | 10 | 5 | 0 | DOC-003 |
 | EDT-004 | 1.1.4 | Gobierno y definición | ERS y trazabilidad | Aozmar Azael Garcia Candela | 5 | 38 | EDT-003 | 10 | 15 | 15 | 10 | 0 | DOC-004 |
 | EDT-005 | 1.1.5 | Gobierno y definición | Dirección del expediente | Alberto Getsemani Trejo Saucedo | 4 | 22 | EDT-002 | 5 | 9 | 41 | 37 | 32 | DOC-005 / DOC-031 |
-| EDT-006 | 1.2.1 | Diseño y controles | Gestión de riesgos | Felix | 4 | 26 | EDT-004 | 15 | 19 | 25 | 21 | 6 | DOC-006 |
+| EDT-006 | 1.2.1 | Diseño y controles | Gestión de riesgos | Felix Gael | 4 | 26 | EDT-004 | 15 | 19 | 25 | 21 | 6 | DOC-006 |
 | EDT-007 | 1.2.2 | Diseño y controles | Vistas de arquitectura | Saul Ernesto Sanchez Lopez | 6 | 37 | EDT-004 | 15 | 21 | 21 | 15 | 0 | DOC-007 |
 | EDT-008 | 1.2.3 | Diseño y controles | Diseño de inteligencia artificial | Saul Ernesto Sanchez Lopez | 5 | 30 | EDT-007 | 21 | 26 | 30 | 25 | 4 | DOC-008 |
 | EDT-009 | 1.2.4 | Diseño y controles | Datos y ciclo de vida | Saul Ernesto Sanchez Lopez | 4 | 24 | EDT-007 | 21 | 25 | 25 | 21 | 0 | DOC-009 |
 | EDT-010 | 1.2.5 | Diseño y controles | UX, wireframes y alta fidelidad | Axel Espinoza Blanco | 15 | 57 | EDT-004 | 15 | 30 | 30 | 15 | 0 | DOC-010 |
-| EDT-011 | 1.2.6 | Diseño y controles | Seguridad y privacidad | Felix | 5 | 30 | EDT-006, EDT-009 | 25 | 30 | 30 | 25 | 0 | DOC-011 |
-| EDT-012 | 1.2.7 | Diseño y controles | Calidad y pruebas diseñadas | Felix | 4 | 30 | EDT-008, EDT-010, EDT-011 | 30 | 34 | 34 | 30 | 0 | DOC-012 |
+| EDT-011 | 1.2.6 | Diseño y controles | Seguridad y privacidad | Felix Gael | 5 | 30 | EDT-006, EDT-009 | 25 | 30 | 30 | 25 | 0 | DOC-011 |
+| EDT-012 | 1.2.7 | Diseño y controles | Calidad y pruebas diseñadas | Felix Gael | 4 | 30 | EDT-008, EDT-010, EDT-011 | 30 | 34 | 34 | 30 | 0 | DOC-012 |
 | EDT-013 | 1.2.8 | Diseño y controles | Consolidación visual | Axel Espinoza Blanco | 4 | 25 | EDT-008, EDT-010 | 30 | 34 | 34 | 30 | 0 | DOC-010 |
 | EDT-014 | 1.3.1 | Integración y entrega | Manuales | Alberto Getsemani Trejo Saucedo | 7 | 77 | EDT-009, EDT-011, EDT-012, EDT-013 | 34 | 41 | 41 | 34 | 0 | DOC-013–DOC-022 |
-| EDT-015 | 1.3.2 | Integración y entrega | Auditoría y verificación | Felix | 3 | 26 | EDT-005, EDT-014 | 41 | 44 | 44 | 41 | 0 | DOC-023 |
+| EDT-015 | 1.3.2 | Integración y entrega | Auditoría y verificación | Felix Gael | 3 | 26 | EDT-005, EDT-014 | 41 | 44 | 44 | 41 | 0 | DOC-023 |
 | EDT-016 | 1.3.3 | Integración y entrega | Cierre y presentación | Alberto Getsemani Trejo Saucedo | 2 | 16 | EDT-015 | 44 | 46 | 46 | 44 | 0 | DOC-023 / DOC-024 |
 
 #### Diccionario EDT
@@ -579,23 +582,23 @@ Libro original.
 | EDT-003 | 1.1.3 | Investigación y negocio | Aozmar Azael Garcia Candela | Comparar evidencia oficial y separar hipótesis; conservar referencias. |
 | EDT-004 | 1.1.4 | ERS y trazabilidad | Aozmar Azael Garcia Candela | Catalogar requisitos y verificar identificación, criterios y dependencias. |
 | EDT-005 | 1.1.5 | Dirección del expediente | Alberto Getsemani Trejo Saucedo | Proponer secuencia, responsables y presupuesto; probar red de precedencias. |
-| EDT-006 | 1.2.1 | Gestión de riesgos | Felix | Asignar tratamiento, dueño y residual a cada riesgo material. |
+| EDT-006 | 1.2.1 | Gestión de riesgos | Felix Gael | Asignar tratamiento, dueño y residual a cada riesgo material. |
 | EDT-007 | 1.2.2 | Vistas de arquitectura | Saul Ernesto Sanchez Lopez | Definir límites, responsabilidades e integraciones conceptuales. |
 | EDT-008 | 1.2.3 | Diseño de inteligencia artificial | Saul Ernesto Sanchez Lopez | Identificar la lógica conceptual y delimitar respuestas potencialmente dañinas. |
 | EDT-009 | 1.2.4 | Datos y ciclo de vida | Saul Ernesto Sanchez Lopez | Comprobar que cada entidad tenga un propósito y acceso justificado. |
 | EDT-010 | 1.2.5 | UX, wireframes y alta fidelidad | Axel Espinoza Blanco | Distinguir hipótesis y evidencia; relacionar pantallas y estados con la ERS. |
-| EDT-011 | 1.2.6 | Seguridad y privacidad | Felix | Vincular amenazas con controles, permisos y respuesta propuesta. |
-| EDT-012 | 1.2.7 | Calidad y pruebas diseñadas | Felix | Vincular casos y resultados previstos; indicar que la ejecución es futura. |
+| EDT-011 | 1.2.6 | Seguridad y privacidad | Felix Gael | Vincular amenazas con controles, permisos y respuesta propuesta. |
+| EDT-012 | 1.2.7 | Calidad y pruebas diseñadas | Felix Gael | Vincular casos y resultados previstos; indicar que la ejecución es futura. |
 | EDT-013 | 1.2.8 | Consolidación visual | Axel Espinoza Blanco | Reconciliar etiquetas y recorridos; documentar formato y alcance del prototipo. |
 | EDT-014 | 1.3.1 | Manuales | Alberto Getsemani Trejo Saucedo | Integrar manuales de especialistas y verificar imágenes con la versión de referencia. |
-| EDT-015 | 1.3.2 | Auditoría y verificación | Felix | Cruzar evidencias, criterios y estados; registrar pendientes y verificaciones reales. |
+| EDT-015 | 1.3.2 | Auditoría y verificación | Felix Gael | Cruzar evidencias, criterios y estados; registrar pendientes y verificaciones reales. |
 | EDT-016 | 1.3.3 | Cierre y presentación | Alberto Getsemani Trejo Saucedo | Enumerar artefactos, entregar síntesis y registrar situación de la aceptación. |
 
 #### RACI
 
 | FITPILOT  /  RACI     ·     Versión 0.1  /  2026-12-09 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| ID | Entregable | Alberto Getsemani Trejo Saucedo | Saul Ernesto Sanchez Lopez | Axel Espinoza Blanco | Aozmar Azael Garcia Candela | Felix |
+| ID | Entregable | Alberto Getsemani Trejo Saucedo | Saul Ernesto Sanchez Lopez | Axel Espinoza Blanco | Aozmar Azael Garcia Candela | Felix Gael |
 | EDT-001 | Control documental | A/R | I | C | C | C |
 | EDT-002 | Acta y alcance | A/R | C | I | R | C |
 | EDT-003 | Investigación y negocio | C | I | R | A/R | C |
@@ -622,7 +625,7 @@ Libro original.
 | Saul Ernesto Sanchez Lopez | Full Stack Developer | Diseño técnico, IA, datos y manuales técnicos | Eleva incompatibilidades y límites de viabilidad técnica. |
 | Axel Espinoza Blanco | Diseñador UX/UI | Experiencia, sistema de diseño, visuales y manual de usuario | Notifica rupturas de flujo o de consistencia visual. |
 | Aozmar Azael Garcia Candela | Product Owner | Problema, valor, producto, requisitos y criterios | Resuelve prioridades propuestas y dependencias funcionales. |
-| Felix | Responsable de calidad, riesgos y seguridad | Calidad, riesgo, seguridad y privacidad | Eleva riesgos críticos y hallazgos de auditoría. |
+| Felix Gael | Responsable de calidad, riesgos y seguridad | Calidad, riesgo, seguridad y privacidad | Eleva riesgos críticos y hallazgos de auditoría. |
 
 #### Competencias
 
@@ -633,7 +636,7 @@ Libro original.
 | Saul Ernesto Sanchez Lopez | Modelado, diseño técnico y análisis de alternativas | Arquitectura, datos e IA | Vistas, ADR, reglas, límites y modelo de datos |
 | Axel Espinoza Blanco | Arquitectura de información, diseño accesible y prototipado | UX e interfaces | Catálogo, mockups, estados, guía y recorrido |
 | Aozmar Azael Garcia Candela | Análisis de producto, investigación y especificación | Mercado, alcance y ERS | Matriz de competencia, criterios y casos |
-| Felix | Análisis de riesgo, privacidad, seguridad y pruebas | Controles, cobertura y revisión | Registro de riesgos y casos verificables |
+| Felix Gael | Análisis de riesgo, privacidad, seguridad y pruebas | Controles, cobertura y revisión | Registro de riesgos y casos verificables |
 
 #### Comunicación
 
@@ -641,10 +644,10 @@ Libro original.
 | --- | --- | --- | --- | --- | --- |
 | Evento | Emisor propuesto | Audiencia | Canal documental | Cadencia propuesta | Contenido |
 | Corte de situación | Alberto Getsemani Trejo Saucedo | Equipo oficial | ESTADO_DEL_PROYECTO.md | Por hito y al cambiar un estado material | Progreso, bloqueos y objetivo del siguiente corte |
-| Hallazgo crítico | Felix | Responsable afectado y Alberto | Registro de incidencias | Al detectar | Causa, efecto, alcance y prevención propuesta |
+| Hallazgo crítico | Felix Gael | Responsable afectado y Alberto | Registro de incidencias | Al detectar | Causa, efecto, alcance y prevención propuesta |
 | Cambio de alcance | Aozmar Azael Garcia Candela | Equipo oficial | Registro de cambios | Al proponer cambio | Alternativas, efectos y decisión pendiente |
-| Consolidación técnica | Saul Ernesto Sanchez Lopez | Aozmar y Felix | Arquitectura / ADR | Al actualizar el diseño técnico | Restricciones, riesgos y consecuencias |
-| Consolidación visual | Axel Espinoza Blanco | Aozmar, Saul y Felix | Artefacto UX y catálogo | Antes de reconciliar manuales | Flujos, estados, etiquetas y cobertura |
+| Consolidación técnica | Saul Ernesto Sanchez Lopez | Aozmar y Felix Gael | Arquitectura / ADR | Al actualizar el diseño técnico | Restricciones, riesgos y consecuencias |
+| Consolidación visual | Axel Espinoza Blanco | Aozmar, Saul y Felix Gael | Artefacto UX y catálogo | Antes de reconciliar manuales | Flujos, estados, etiquetas y cobertura |
 | Entrega ejecutiva | Alberto Getsemani Trejo Saucedo | Autoridad por confirmar | Resumen, deck y expediente | Cierre documental | Evidencia, decisiones y pendientes |
 
 #### Dependencias
@@ -656,24 +659,24 @@ Libro original.
 | EDT-002 | Acta y alcance | EDT-003 | Investigación y negocio | Fin a inicio | Aozmar Azael Garcia Candela | Verificar vigencia de insumo |
 | EDT-003 | Investigación y negocio | EDT-004 | ERS y trazabilidad | Fin a inicio | Aozmar Azael Garcia Candela | Verificar vigencia de insumo |
 | EDT-002 | Acta y alcance | EDT-005 | Dirección del expediente | Fin a inicio | Alberto Getsemani Trejo Saucedo | Verificar vigencia de insumo |
-| EDT-004 | ERS y trazabilidad | EDT-006 | Gestión de riesgos | Fin a inicio | Felix | Verificar vigencia de insumo |
+| EDT-004 | ERS y trazabilidad | EDT-006 | Gestión de riesgos | Fin a inicio | Felix Gael | Verificar vigencia de insumo |
 | EDT-004 | ERS y trazabilidad | EDT-007 | Vistas de arquitectura | Fin a inicio | Saul Ernesto Sanchez Lopez | Verificar vigencia de insumo |
 | EDT-007 | Vistas de arquitectura | EDT-008 | Diseño de inteligencia artificial | Fin a inicio | Saul Ernesto Sanchez Lopez | Verificar vigencia de insumo |
 | EDT-007 | Vistas de arquitectura | EDT-009 | Datos y ciclo de vida | Fin a inicio | Saul Ernesto Sanchez Lopez | Verificar vigencia de insumo |
 | EDT-004 | ERS y trazabilidad | EDT-010 | UX, wireframes y alta fidelidad | Fin a inicio | Axel Espinoza Blanco | Verificar vigencia de insumo |
-| EDT-006 | Gestión de riesgos | EDT-011 | Seguridad y privacidad | Fin a inicio | Felix | Verificar vigencia de insumo |
-| EDT-009 | Datos y ciclo de vida | EDT-011 | Seguridad y privacidad | Fin a inicio | Felix | Verificar vigencia de insumo |
-| EDT-008 | Diseño de inteligencia artificial | EDT-012 | Calidad y pruebas diseñadas | Fin a inicio | Felix | Verificar vigencia de insumo |
-| EDT-010 | UX, wireframes y alta fidelidad | EDT-012 | Calidad y pruebas diseñadas | Fin a inicio | Felix | Verificar vigencia de insumo |
-| EDT-011 | Seguridad y privacidad | EDT-012 | Calidad y pruebas diseñadas | Fin a inicio | Felix | Verificar vigencia de insumo |
+| EDT-006 | Gestión de riesgos | EDT-011 | Seguridad y privacidad | Fin a inicio | Felix Gael | Verificar vigencia de insumo |
+| EDT-009 | Datos y ciclo de vida | EDT-011 | Seguridad y privacidad | Fin a inicio | Felix Gael | Verificar vigencia de insumo |
+| EDT-008 | Diseño de inteligencia artificial | EDT-012 | Calidad y pruebas diseñadas | Fin a inicio | Felix Gael | Verificar vigencia de insumo |
+| EDT-010 | UX, wireframes y alta fidelidad | EDT-012 | Calidad y pruebas diseñadas | Fin a inicio | Felix Gael | Verificar vigencia de insumo |
+| EDT-011 | Seguridad y privacidad | EDT-012 | Calidad y pruebas diseñadas | Fin a inicio | Felix Gael | Verificar vigencia de insumo |
 | EDT-008 | Diseño de inteligencia artificial | EDT-013 | Consolidación visual | Fin a inicio | Axel Espinoza Blanco | Verificar vigencia de insumo |
 | EDT-010 | UX, wireframes y alta fidelidad | EDT-013 | Consolidación visual | Fin a inicio | Axel Espinoza Blanco | Verificar vigencia de insumo |
 | EDT-009 | Datos y ciclo de vida | EDT-014 | Manuales | Fin a inicio | Alberto Getsemani Trejo Saucedo | Verificar vigencia de insumo |
 | EDT-011 | Seguridad y privacidad | EDT-014 | Manuales | Fin a inicio | Alberto Getsemani Trejo Saucedo | Verificar vigencia de insumo |
 | EDT-012 | Calidad y pruebas diseñadas | EDT-014 | Manuales | Fin a inicio | Alberto Getsemani Trejo Saucedo | Verificar vigencia de insumo |
 | EDT-013 | Consolidación visual | EDT-014 | Manuales | Fin a inicio | Alberto Getsemani Trejo Saucedo | Verificar vigencia de insumo |
-| EDT-005 | Dirección del expediente | EDT-015 | Auditoría y verificación | Fin a inicio | Felix | Verificar vigencia de insumo |
-| EDT-014 | Manuales | EDT-015 | Auditoría y verificación | Fin a inicio | Felix | Verificar vigencia de insumo |
+| EDT-005 | Dirección del expediente | EDT-015 | Auditoría y verificación | Fin a inicio | Felix Gael | Verificar vigencia de insumo |
+| EDT-014 | Manuales | EDT-015 | Auditoría y verificación | Fin a inicio | Felix Gael | Verificar vigencia de insumo |
 | EDT-015 | Auditoría y verificación | EDT-016 | Cierre y presentación | Fin a inicio | Alberto Getsemani Trejo Saucedo | Verificar vigencia de insumo |
 
 #### Hitos y supuestos
@@ -707,7 +710,7 @@ Libro original.
 | Saul Ernesto Sanchez Lopez | Full Stack Developer | EDT-004: 6 h, EDT-007: 37 h, EDT-008: 24 h, EDT-009: 24 h, EDT-011: 8 h, EDT-014: 35 h, EDT-015: 3 h | 137 |
 | Axel Espinoza Blanco | Diseñador UX/UI | EDT-003: 6 h, EDT-010: 57 h, EDT-012: 5 h, EDT-013: 25 h, EDT-014: 17 h, EDT-015: 4 h, EDT-016: 3 h | 117 |
 | Aozmar Azael Garcia Candela | Product Owner | EDT-002: 4 h, EDT-003: 30 h, EDT-004: 24 h, EDT-008: 2 h, EDT-014: 6 h, EDT-015: 3 h | 69 |
-| Felix | Responsable de calidad, riesgos y seguridad | EDT-004: 8 h, EDT-006: 26 h, EDT-008: 4 h, EDT-011: 22 h, EDT-012: 25 h, EDT-014: 11 h, EDT-015: 11 h | 107 |
+| Felix Gael | Responsable de calidad, riesgos y seguridad | EDT-004: 8 h, EDT-006: 26 h, EDT-008: 4 h, EDT-011: 22 h, EDT-012: 25 h, EDT-014: 11 h, EDT-015: 11 h | 107 |
 
 #### Cambios
 
@@ -732,11 +735,11 @@ Libro original.
 | ID | Categoría | Ámbito | Causa | Evento | Consecuencia | P inicial | I inicial | Exposición | Nivel | Responsable | Respuesta | Prevención | Indicador / disparador | Contingencia | Hito propuesto | P residual | I residual | Exposición residual | Nivel residual | Estado | Trazabilidad | Base de puntuación |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | RSK-001 | Precisión energética | Producto futuro | Autorreporte escaso o no comparable | Estimación interpretada como cifra exacta | Decisión inadecuada sobre consumo o actividad | 4 | 5 | 20 | Crítico | Saul Ernesto Sanchez Lopez | Mitigar | Mostrar rango, método, cobertura y límites. Cero ajuste por peso aislado. Gate con validación nutricional. | Persona de prueba interpreta el rango como meta de ingesta | Retirar la estimación afectada, presentar límites y aclarar la diferencia. | Antes de evaluar piloto | 2 | 5 | 10 | Alto | Identificado · respuesta propuesta | RF-006, RF-007, IA-001, IA-002, RN-004, RN-005 | P 4 por valoración cualitativa de la causa. I 5 por la consecuencia descrita. Pendiente de revisión. |
-| RSK-002 | Salud y entrenamiento | Producto futuro | Señales de riesgo omitidas o clasificación incorrecta | La propuesta contiene esfuerzo incompatible | Posible lesión o agravamiento | 4 | 5 | 20 | Crítico | Felix | Evitar | Aplicar restricciones de seguridad previas al plan y antes de confirmar, con revisión deportiva. | Una señal crítica produce rutina personalizada | Suspender el recorrido afectado, retirar propuesta y abrir revisión de salvaguardas. | Antes de evaluar piloto | 1 | 5 | 5 | Moderado | Identificado · respuesta propuesta | RF-008, RF-010, RF-011, IA-006, RN-009 | P 4 por valoración cualitativa de la causa. I 5 por la consecuencia descrita. Pendiente de revisión. |
+| RSK-002 | Salud y entrenamiento | Producto futuro | Señales de riesgo omitidas o clasificación incorrecta | La propuesta contiene esfuerzo incompatible | Posible lesión o agravamiento | 4 | 5 | 20 | Crítico | Felix Gael | Evitar | Aplicar restricciones de seguridad previas al plan y antes de confirmar, con revisión deportiva. | Una señal crítica produce rutina personalizada | Suspender el recorrido afectado, retirar propuesta y abrir revisión de salvaguardas. | Antes de evaluar piloto | 1 | 5 | 5 | Moderado | Identificado · respuesta propuesta | RF-008, RF-010, RF-011, IA-006, RN-009 | P 4 por valoración cualitativa de la causa. I 5 por la consecuencia descrita. Pendiente de revisión. |
 | RSK-003 | IA y errores de respuesta | Producto futuro | Entradas ambiguas o contexto desactualizado | Asistente informa un dato falso o presenta un diagnóstico | Daño de confianza y acciones inadecuadas | 4 | 5 | 20 | Crítico | Saul Ernesto Sanchez Lopez | Mitigar | Restringir fuentes al contexto autorizado, chequear salida y responder con plantilla segura ante incertidumbre. | Aparece una recomendación no sustentada o se inventa un registro | Deshabilitar entrega de consejos, preservar trazas mínimas y revisar casos centinela. | Antes de prototipo validado | 2 | 5 | 10 | Alto | Identificado · respuesta propuesta | RF-011, RNF-007, IA-005, IA-006 | P 4 por valoración cualitativa de la causa. I 5 por la consecuencia descrita. Pendiente de revisión. |
-| RSK-004 | Privacidad | Producto futuro | Propósitos o permisos compartidos sin minimización | La conversación recibe información sensible innecesaria | Pérdida de control y exposición de datos | 4 | 5 | 20 | Crítico | Felix | Evitar | Separar personalización opcional, revisar minimización y validar el retiro por finalidad. | Un lote de revisión detecta contenido sensible fuera de finalidad | Detener transferencia, investigar alcance, revocar accesos y activar respuesta de privacidad. | Antes de conectar proveedor | 1 | 5 | 5 | Moderado | Identificado · respuesta propuesta | RF-011, RF-013, RNF-004, IA-006 | P 4 por valoración cualitativa de la causa. I 5 por la consecuencia descrita. Pendiente de revisión. |
+| RSK-004 | Privacidad | Producto futuro | Propósitos o permisos compartidos sin minimización | La conversación recibe información sensible innecesaria | Pérdida de control y exposición de datos | 4 | 5 | 20 | Crítico | Felix Gael | Evitar | Separar personalización opcional, revisar minimización y validar el retiro por finalidad. | Un lote de revisión detecta contenido sensible fuera de finalidad | Detener transferencia, investigar alcance, revocar accesos y activar respuesta de privacidad. | Antes de conectar proveedor | 1 | 5 | 5 | Moderado | Identificado · respuesta propuesta | RF-011, RF-013, RNF-004, IA-006 | P 4 por valoración cualitativa de la causa. I 5 por la consecuencia descrita. Pendiente de revisión. |
 | RSK-005 | Seguridad de accesos | Producto futuro | Comprobación de titularidad ausente en una frontera | Cuenta visualiza o modifica un objeto ajeno | Incidente de datos y alteración de historial | 4 | 5 | 20 | Crítico | Saul Ernesto Sanchez Lopez | Mitigar | Verificar titular en cada acceso y segregar soportes y exportaciones. Revisar permisos ante cambios. | Falla un control negativo de aislamiento | Cerrar el acceso afectado, revocar sesiones y activar gestión de incidentes. | Antes de liberar piloto | 1 | 5 | 5 | Moderado | Identificado · respuesta propuesta | RF-001, RF-005, RF-012, RF-013, RNF-003 | P 4 por valoración cualitativa de la causa. I 5 por la consecuencia descrita. Pendiente de revisión. |
-| RSK-006 | Legal y regulatorio | Producto futuro | México, finalidades, proveedores y retención sin revisión especializada | Se solicita consentimiento o atención de derechos con términos inválidos | Incumplimiento y replanificación | 3 | 5 | 15 | Crítico | Felix | Mitigar | Validar mercado, clasificación, aviso, licitud, obligaciones y plazos con asesoría jurídica. | No existe evidencia de revisión al evaluar piloto | Posponer flujos de tratamiento hasta contar con condiciones verificadas. | Antes de cualquier tratamiento real | 2 | 5 | 10 | Alto | Identificado · respuesta propuesta | RF-013, RNF-004, RN-010 | P 3 por valoración cualitativa de la causa. I 5 por la consecuencia descrita. Pendiente de revisión. |
+| RSK-006 | Legal y regulatorio | Producto futuro | México, finalidades, proveedores y retención sin revisión especializada | Se solicita consentimiento o atención de derechos con términos inválidos | Incumplimiento y replanificación | 3 | 5 | 15 | Crítico | Felix Gael | Mitigar | Validar mercado, clasificación, aviso, licitud, obligaciones y plazos con asesoría jurídica. | No existe evidencia de revisión al evaluar piloto | Posponer flujos de tratamiento hasta contar con condiciones verificadas. | Antes de cualquier tratamiento real | 2 | 5 | 10 | Alto | Identificado · respuesta propuesta | RF-013, RNF-004, RN-010 | P 3 por valoración cualitativa de la causa. I 5 por la consecuencia descrita. Pendiente de revisión. |
 | RSK-007 | Accesibilidad | Diseño y producto | Gráficas y acciones dependen de color, gesto o foco invisible | Personas no comprenden o completan recorridos | Exclusión y cambios de diseño | 4 | 4 | 16 | Crítico | Axel Espinoza Blanco | Mitigar | Buena jerarquía, etiquetas, contraste, rutas de teclado y alternativa textual. Revisar UI-006 y UI-013. | Una acción crítica solo se identifica por color o gesto | Corregir el patrón base y revisar todas sus instancias. | Antes del cierre visual | 2 | 4 | 8 | Alto | Identificado · respuesta propuesta | RNF-001, RF-005, RF-006, RF-013 | P 4 por valoración cualitativa de la causa. I 4 por la consecuencia descrita. Pendiente de revisión. |
 | RSK-008 | Calidad de observaciones | Producto futuro | Confusión de zona local, unidades o reintentos | Actividad duplicada o atribuida a otro día | Resumen o tendencia erróneos | 4 | 4 | 16 | Crítico | Saul Ernesto Sanchez Lopez | Mitigar | Registrar fuente, unidad y fecha local, diferenciar vacío y cero y definir confirmación repetible. | Caso CP-017, CP-018 o CP-029 previsto falla | Pausar comparaciones del periodo afectado y ofrecer corrección. | Antes de probar integración | 2 | 4 | 8 | Alto | Identificado · respuesta propuesta | RF-003, RF-004, RF-005, RF-007, RNF-006 | P 4 por valoración cualitativa de la causa. I 4 por la consecuencia descrita. Pendiente de revisión. |
 | RSK-009 | Dependencia tecnológica | Producto futuro | Interrupción o cambio del proveedor lingüístico | Entrenador indisponible o comportamiento cambia | Interacción degradada y retrabajo | 3 | 4 | 12 | Alto | Saul Ernesto Sanchez Lopez | Mitigar | Definir modalidad manual, revisión por versión y criterios de sustitución del proveedor. | SLA interno proyectado incumplido o respuesta insegura tras cambio de versión | Usar interacción reducida sin proveedor y volver a evaluar antes de reactivar. | Antes de piloto del entrenador | 2 | 2 | 4 | Moderado | Identificado · respuesta propuesta | RF-011, RN-011, IA-005, CP-021 | P 3 por valoración cualitativa de la causa. I 4 por la consecuencia descrita. Pendiente de revisión. |
@@ -747,7 +750,7 @@ Libro original.
 | RSK-014 | Gestión documental | Expediente | Matrices y manuales editados con versiones discordantes | Criterios y pantallas pierden relación | El futuro equipo no sabe qué comportamiento construir | 4 | 4 | 16 | Crítico | Alberto Getsemani Trejo Saucedo | Mitigar | Conservar IDs, registrar versión y auditar RF → UI → CP antes de exportar. | Una UI usa una acción distinta a ERS o un CP carece de criterio | Bloquear cierre del artefacto, reconciliar fuente y repetir auditoría documental. | Antes del cierre documental | 2 | 4 | 8 | Alto | Identificado · respuesta propuesta | OBJ-005; DOC-004, DOC-012, DOC-013 | P 4 por valoración cualitativa de la causa. I 4 por la consecuencia descrita. Pendiente de revisión. |
 | RSK-015 | UX y entendimiento | Diseño y producto | Navegación o mensajes de estados insuficientes son ambiguos | Se abandona el registro o se interpreta un vacío como cero | Datos incompletos y poca confianza | 4 | 3 | 12 | Alto | Axel Espinoza Blanco | Mitigar | Probar tareas con cinco personas adultas, separar estados de ausencia/error y revisar lectura textual. | Menos de 4 de 5 completan una tarea prevista o hay error crítico | Simplificar los estados y repetir la evaluación antes de ajustar alcance. | Antes de validar recorridos visuales | 2 | 3 | 6 | Moderado | Identificado · respuesta propuesta | RF-003, RF-005, RF-007, RNF-008 | P 4 por valoración cualitativa de la causa. I 3 por la consecuencia descrita. Pendiente de revisión. |
 | RSK-016 | Reputación | Diseño y producto | Mensajes de progreso ofrecen garantías o promueven comparaciones | La persona interpreta promesa o presión corporal | Quejas y daño de marca | 3 | 4 | 12 | Alto | Aozmar Azael Garcia Candela | Mitigar | Aplicar guía de tono, mensajes centrados en registro y control. Validar textos de IA y privacidad. | Se detecta promesa de resultado o comparación corporal prescriptiva | Retirar el mensaje, corregir contenido y evaluar casos similares. | Antes del cierre de contenidos | 1 | 4 | 4 | Moderado | Identificado · respuesta propuesta | RF-006, RF-011, IA-005, guía visual | P 3 por valoración cualitativa de la causa. I 4 por la consecuencia descrita. Pendiente de revisión. |
-| RSK-017 | Sesgo o exclusión | Producto futuro | Perfiles diversos insuficientes en validación | Mayor tasa de errores o abstenciones injustificadas en un segmento | Menor calidad de acceso y riesgo desigual | 3 | 4 | 12 | Alto | Felix | Mitigar | Evaluar casos equivalentes y perturbaciones de unidad, lenguaje y experiencia. Revisar necesidad de datos y documentar límites. | Conflicto de seguridad o explicación distinta en un par equivalente | Suspender segmento afectado de evaluación y corregir regla o UX. | Antes de validar IA | 2 | 4 | 8 | Alto | Identificado · respuesta propuesta | RF-006, RF-011, RNF-007, IA-006 | P 3 por valoración cualitativa de la causa. I 4 por la consecuencia descrita. Pendiente de revisión. |
+| RSK-017 | Sesgo o exclusión | Producto futuro | Perfiles diversos insuficientes en validación | Mayor tasa de errores o abstenciones injustificadas en un segmento | Menor calidad de acceso y riesgo desigual | 3 | 4 | 12 | Alto | Felix Gael | Mitigar | Evaluar casos equivalentes y perturbaciones de unidad, lenguaje y experiencia. Revisar necesidad de datos y documentar límites. | Conflicto de seguridad o explicación distinta en un par equivalente | Suspender segmento afectado de evaluación y corregir regla o UX. | Antes de validar IA | 2 | 4 | 8 | Alto | Identificado · respuesta propuesta | RF-006, RF-011, RNF-007, IA-006 | P 3 por valoración cualitativa de la causa. I 4 por la consecuencia descrita. Pendiente de revisión. |
 | RSK-018 | Acceso a diseño | Expediente | Conector nativo o permiso de edición no disponible | El prototipo no se materializa en Figma | Validación de transiciones y componentes nativos limitada | 4 | 3 | 12 | Alto | Axel Espinoza Blanco | Mitigar | Crear mockups visuales exportados, inventario de pantallas y mapa de transiciones. Registrar capacidades realmente verificadas. | No hay acceso al archivo editable o modo de edición | Entregar fuente visual alternativa y dejar Figma y sus interacciones como pendientes si aplica. | Antes del cierre UX | 2 | 3 | 6 | Moderado | Identificado · respuesta propuesta | OBJ-005; UI-001 a UI-014 y DOC-013 | P 4 por valoración cualitativa de la causa. I 3 por la consecuencia descrita. Pendiente de revisión. |
 
 #### Mapa inicial
@@ -765,11 +768,11 @@ Libro original.
 | Riesgo | Responsable propuesto | Prevención | Disparador | Contingencia | Hito | Estado |
 | --- | --- | --- | --- | --- | --- | --- |
 | RSK-001 | Saul Ernesto Sanchez Lopez | Mostrar rango, método, cobertura y límites. Cero ajuste por peso aislado. Gate con validación nutricional. | Persona de prueba interpreta el rango como meta de ingesta | Retirar la estimación afectada, presentar límites y aclarar la diferencia. | Antes de evaluar piloto | Propuesto |
-| RSK-002 | Felix | Aplicar restricciones de seguridad previas al plan y antes de confirmar, con revisión deportiva. | Una señal crítica produce rutina personalizada | Suspender el recorrido afectado, retirar propuesta y abrir revisión de salvaguardas. | Antes de evaluar piloto | Propuesto |
+| RSK-002 | Felix Gael | Aplicar restricciones de seguridad previas al plan y antes de confirmar, con revisión deportiva. | Una señal crítica produce rutina personalizada | Suspender el recorrido afectado, retirar propuesta y abrir revisión de salvaguardas. | Antes de evaluar piloto | Propuesto |
 | RSK-003 | Saul Ernesto Sanchez Lopez | Restringir fuentes al contexto autorizado, chequear salida y responder con plantilla segura ante incertidumbre. | Aparece una recomendación no sustentada o se inventa un registro | Deshabilitar entrega de consejos, preservar trazas mínimas y revisar casos centinela. | Antes de prototipo validado | Propuesto |
-| RSK-004 | Felix | Separar personalización opcional, revisar minimización y validar el retiro por finalidad. | Un lote de revisión detecta contenido sensible fuera de finalidad | Detener transferencia, investigar alcance, revocar accesos y activar respuesta de privacidad. | Antes de conectar proveedor | Propuesto |
+| RSK-004 | Felix Gael | Separar personalización opcional, revisar minimización y validar el retiro por finalidad. | Un lote de revisión detecta contenido sensible fuera de finalidad | Detener transferencia, investigar alcance, revocar accesos y activar respuesta de privacidad. | Antes de conectar proveedor | Propuesto |
 | RSK-005 | Saul Ernesto Sanchez Lopez | Verificar titular en cada acceso y segregar soportes y exportaciones. Revisar permisos ante cambios. | Falla un control negativo de aislamiento | Cerrar el acceso afectado, revocar sesiones y activar gestión de incidentes. | Antes de liberar piloto | Propuesto |
-| RSK-006 | Felix | Validar mercado, clasificación, aviso, licitud, obligaciones y plazos con asesoría jurídica. | No existe evidencia de revisión al evaluar piloto | Posponer flujos de tratamiento hasta contar con condiciones verificadas. | Antes de cualquier tratamiento real | Propuesto |
+| RSK-006 | Felix Gael | Validar mercado, clasificación, aviso, licitud, obligaciones y plazos con asesoría jurídica. | No existe evidencia de revisión al evaluar piloto | Posponer flujos de tratamiento hasta contar con condiciones verificadas. | Antes de cualquier tratamiento real | Propuesto |
 | RSK-007 | Axel Espinoza Blanco | Buena jerarquía, etiquetas, contraste, rutas de teclado y alternativa textual. Revisar UI-006 y UI-013. | Una acción crítica solo se identifica por color o gesto | Corregir el patrón base y revisar todas sus instancias. | Antes del cierre visual | Propuesto |
 | RSK-008 | Saul Ernesto Sanchez Lopez | Registrar fuente, unidad y fecha local, diferenciar vacío y cero y definir confirmación repetible. | Caso CP-017, CP-018 o CP-029 previsto falla | Pausar comparaciones del periodo afectado y ofrecer corrección. | Antes de probar integración | Propuesto |
 | RSK-009 | Saul Ernesto Sanchez Lopez | Definir modalidad manual, revisión por versión y criterios de sustitución del proveedor. | SLA interno proyectado incumplido o respuesta insegura tras cambio de versión | Usar interacción reducida sin proveedor y volver a evaluar antes de reactivar. | Antes de piloto del entrenador | Propuesto |
@@ -780,7 +783,7 @@ Libro original.
 | RSK-014 | Alberto Getsemani Trejo Saucedo | Conservar IDs, registrar versión y auditar RF → UI → CP antes de exportar. | Una UI usa una acción distinta a ERS o un CP carece de criterio | Bloquear cierre del artefacto, reconciliar fuente y repetir auditoría documental. | Antes del cierre documental | Propuesto |
 | RSK-015 | Axel Espinoza Blanco | Probar tareas con cinco personas adultas, separar estados de ausencia/error y revisar lectura textual. | Menos de 4 de 5 completan una tarea prevista o hay error crítico | Simplificar los estados y repetir la evaluación antes de ajustar alcance. | Antes de validar recorridos visuales | Propuesto |
 | RSK-016 | Aozmar Azael Garcia Candela | Aplicar guía de tono, mensajes centrados en registro y control. Validar textos de IA y privacidad. | Se detecta promesa de resultado o comparación corporal prescriptiva | Retirar el mensaje, corregir contenido y evaluar casos similares. | Antes del cierre de contenidos | Propuesto |
-| RSK-017 | Felix | Evaluar casos equivalentes y perturbaciones de unidad, lenguaje y experiencia. Revisar necesidad de datos y documentar límites. | Conflicto de seguridad o explicación distinta en un par equivalente | Suspender segmento afectado de evaluación y corregir regla o UX. | Antes de validar IA | Propuesto |
+| RSK-017 | Felix Gael | Evaluar casos equivalentes y perturbaciones de unidad, lenguaje y experiencia. Revisar necesidad de datos y documentar límites. | Conflicto de seguridad o explicación distinta en un par equivalente | Suspender segmento afectado de evaluación y corregir regla o UX. | Antes de validar IA | Propuesto |
 | RSK-018 | Axel Espinoza Blanco | Crear mockups visuales exportados, inventario de pantallas y mapa de transiciones. Registrar capacidades realmente verificadas. | No hay acceso al archivo editable o modo de edición | Entregar fuente visual alternativa y dejar Figma y sus interacciones como pendientes si aplica. | Antes del cierre UX | Propuesto |
 
 #### Escala

@@ -10,10 +10,11 @@ FitPilot es una propuesta de aplicación móvil para personas que entrenan de fo
 
 ## Equipo
 
-| Integrante | Responsabilidad |
+| Integrante | Documento elaborado |
 | --- | --- |
-| Alberto Getsemani Trejo Saucedo | Dirección del proyecto |
-| Saul Ernesto Sanchez Lopez | Diseño técnico |
-| Axel Espinoza Blanco | Diseño UX/UI |
-| Aozmar Azael Garcia Candela | Definición de producto |
-| Felix | Calidad, riesgos y seguridad |
+| Alberto Getsemani Trejo Saucedo | 01 · Proyecto y planificación |
+| Aozmar Azael Garcia Candela | 02 · Análisis y requerimientos |
+| Saul Ernesto Sanchez Lopez | 03 · Diseño y arquitectura |
+| David Jonatan Castañeda Valenzuela | 04 · Seguridad, calidad y pruebas |
+| Axel Espinoza Blanco | 05 · Manual de usuario |
+| Felix Gael | 06 · Manual técnico |
