@@ -4,9 +4,11 @@ FitPilot es una propuesta de aplicación móvil para personas que entrenan de fo
 
 **Estado:** diseño conceptual y planificación. La validación con personas usuarias y la aceptación formal están pendientes.
 
-## Documento
+## Documentos
 
 [01 · Proyecto y planificación](docs/01-proyecto-y-planificacion.md) reúne el problema, el alcance, los objetivos, el cronograma, el presupuesto y los riesgos.
+
+[02 · Análisis y requerimientos](docs/02-analisis-y-requerimientos.md) reúne los requisitos, las reglas del producto y los flujos de usuario.
 
 ## Equipo
 
