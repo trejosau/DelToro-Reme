@@ -1,5 +1,7 @@
 # 02 · Análisis y requerimientos
 
+**Elaborado por Aozmar Azael Garcia Candela.**
+
 [Índice general](../README.md) · [01](01-proyecto-y-planificacion.md) · [03](03-diseno-y-arquitectura.md) · [04](04-seguridad-calidad-y-pruebas.md) · [05](05-manual-de-usuario.md) · [06](06-manual-tecnico.md)
 
 [Actores y alcance de la ERS](#actores-y-alcance-de-la-ers) · [Procesos, casos de uso y flujos de usuario](#procesos-casos-de-uso-y-flujos-de-usuario) · [Especificación de requerimientos incorporada](#especificación-de-requerimientos-incorporada) · [Catálogo y trazabilidad](#catálogo-y-trazabilidad) · [Especificación de interacciones](#especificación-de-interacciones)
@@ -96,7 +98,7 @@ Edición original en [Word](../03_Ingenieria_de_Requerimientos/DOC-004_ERS.docx)
 | Versión y fecha | 1.0 · 9 de diciembre de 2026 |
 | Estado | Elaborado · pendiente de validación |
 | Responsable asignado | Aozmar Azael Garcia Candela |
-| Revisión propuesta | Felix / Saul Ernesto Sanchez Lopez / Axel Espinoza Blanco |
+| Revisión propuesta | David Jonatan Castañeda Valenzuela / Saul Ernesto Sanchez Lopez / Axel Espinoza Blanco |
 | Autoría material | Asistencia documental de Codex |
 | Historial | 1.0 · Emisión del expediente conceptual |
 
@@ -434,7 +436,7 @@ El [PDF original de la ERS](../03_Ingenieria_de_Requerimientos/DOC-004_ERS.pdf) 
 
 #### 07  Gestión de cambios y evidencias
 
-La revisión propone mantener el ID al corregir una ambigüedad y retirar con registro de estado al eliminar una capacidad. El Product Owner valora impacto de producto, Felix revisa aceptación, seguridad y riesgos, y Saul y Axel revisan las dependencias técnicas y visuales. El Project Manager registra la decisión y actualiza el inventario.
+La revisión propone mantener el ID al corregir una ambigüedad y retirar con registro de estado al eliminar una capacidad. El Product Owner valora impacto de producto, David Jonatan Castañeda Valenzuela revisa aceptación, seguridad y riesgos, y Saul y Axel revisan las dependencias técnicas y visuales. El Project Manager registra la decisión y actualiza el inventario.
 
 Antes de solicitar aceptación, contrastar ERS, prototipo, manual y casos. Verificar que cada RF y RNF tiene objetivo, condición observable, evidencia prevista y estado explícito. Los CP del producto permanecen diseñados sin ejecución.
 
