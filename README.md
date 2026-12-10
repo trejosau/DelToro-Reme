@@ -10,6 +10,8 @@ FitPilot es una propuesta de aplicación móvil para personas que entrenan de fo
 
 [02 · Análisis y requerimientos](docs/02-analisis-y-requerimientos.md) reúne los requisitos, las reglas del producto y los flujos de usuario.
 
+[04 · Seguridad, calidad y pruebas](docs/04-seguridad-calidad-y-pruebas.md) reúne los controles de privacidad, el modelo de amenazas, los criterios de aceptación y los casos de prueba diseñados.
+
 ## Equipo
 
 | Integrante | Documento elaborado |
