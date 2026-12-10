@@ -1,24 +1,22 @@
 # 01 · Proyecto y planificación
 
-[Índice general](../README.md) · [02](02-analisis-y-requerimientos.md) · [03](03-diseno-y-arquitectura.md) · [04](04-seguridad-calidad-y-pruebas.md) · [05](05-manual-de-usuario.md) · [06](06-manual-tecnico.md)
-
-[Introducción, problema y justificación](#introducción-problema-y-justificación) · [Objetivo general y objetivos específicos](#objetivo-general-y-objetivos-específicos) · [Alcance, público y límites](#alcance-público-y-límites) · [Equipo, metodología, cronograma y viabilidad](#equipo-metodología-cronograma-y-viabilidad) · [Riesgos, implantación futura y resultados esperados](#riesgos-implantación-futura-y-resultados-esperados) · [Cierre y próximos cortes](#cierre-y-próximos-cortes) · [Documentos de proyecto incorporados](#documentos-de-proyecto-incorporados) · [Matrices de proyecto](#matrices-de-proyecto) · [Verificaciones anteriores del expediente](#verificaciones-anteriores-del-expediente)
+[Volver a FitPilot](../README.md)
 
 ## Introducción, problema y justificación
 
-FitPilot estudia cómo reunir actividad, mantenimiento energético y entrenamiento en una misma experiencia móvil. La hipótesis es que una persona con horarios cambiantes puede interpretar mejor sus registros y reorganizar su semana si ve el origen de cada sugerencia y puede decidir cuándo aplicarla. La investigación compara Strava, MyFitnessPal y Fitbod y conserva perfiles, procesos y un modelo de negocio hipotéticos. La especificación v0.2 presenta el [análisis de producto](../../FitPilot.pdf#page=3).
+FitPilot estudia cómo reunir actividad, mantenimiento energético y entrenamiento en una misma experiencia móvil. La hipótesis es que una persona con horarios cambiantes puede interpretar mejor sus registros y reorganizar su semana si ve el origen de cada sugerencia y puede decidir cuándo aplicarla. La investigación compara Strava, MyFitnessPal y Fitbod y conserva perfiles, procesos y un modelo de negocio hipotéticos.
 
 ## Objetivo general y objetivos específicos
 
 Elaborar un expediente conceptual que permita decidir qué construir, cómo verificarlo y cuáles son los límites de la orientación que ofrecería FitPilot.
 
-| ID | Objetivo específico | Evidencia |
+| ID | Objetivo | Evidencia prevista |
 | --- | --- | --- |
-| OBJ-001 | Configurar perfil y registrar actividad manual. | [RF-001 a RF-005](02-analisis-y-requerimientos.md) y [procedimientos de uso](05-manual-de-usuario.md). |
-| OBJ-002 | Consultar y comprender un intervalo aproximado de mantenimiento. | [RF-006 y RF-007](02-analisis-y-requerimientos.md), [diseño de IA](03-diseno-y-arquitectura.md#inteligencia-artificial) y [casos diseñados](04-seguridad-calidad-y-pruebas.md). |
-| OBJ-003 | Consultar, registrar y adaptar sesiones del plan semanal. | [RF-008 a RF-010 y RF-012](02-analisis-y-requerimientos.md) y [guía de uso](05-manual-de-usuario.md). |
-| OBJ-004 | Decidir sobre cada propuesta, el consentimiento y los datos personales. | [RF-011 a RF-014](02-analisis-y-requerimientos.md), [seguridad](04-seguridad-calidad-y-pruebas.md) y [operación prevista](06-manual-tecnico.md). |
-| OBJ-005 | Integrar un expediente localizable con criterios verificables. | [Índice general](../README.md) y cierre documental incorporado en este capítulo. |
+| OBJ-001 | Configurar el perfil y registrar actividad manual. | Escenarios de alta y captura, con un criterio y un caso diseñado por recorrido. |
+| OBJ-002 | Consultar y entender el intervalo de mantenimiento. | Casos de salida informativa, datos insuficientes y abstención. |
+| OBJ-003 | Consultar, registrar y adaptar el plan semanal. | Recorridos de vista previa, confirmación y rechazo. |
+| OBJ-004 | Controlar propuestas, consentimiento y datos personales. | Criterios para decidir sobre un cambio, retirar permisos y solicitar datos. |
+| OBJ-005 | Mantener un expediente trazable. | Registro de entregables, responsables y estado de revisión. |
 
 ## Alcance, público y límites
 
@@ -30,8 +28,6 @@ La dirección organiza el trabajo por entregables. Negocio estabiliza la ERS y d
 
 ### Equipo y responsabilidades
 
-**FitPilot · 0.1 · 2026-12-09**
-
 | Integrante | Rol oficial | Responsabilidad asignada |
 |---|---|---|
 | Alberto Getsemani Trejo Saucedo | Project Manager | Liderazgo, alcance, gobierno, costos, cronograma, integración y cierre. |
@@ -40,45 +36,38 @@ La dirección organiza el trabajo por entregables. Negocio estabiliza la ERS y d
 | Aozmar Azael Garcia Candela | Product Owner | Mercado, definición de producto, MVP, ERS, priorización y trazabilidad. |
 | Felix | Responsable de calidad, riesgos y seguridad | Riesgos, controles, privacidad, auditorías y estrategia de pruebas. |
 
-Las funciones son asignaciones propuestas. Product Owner coordina la secuencia de valor. Full Stack Developer es responsable técnico del diseño conceptual. Los cinco roles participan en las revisiones transversales según la [matriz RACI](../04_Direccion_del_Proyecto/DOC-031_Planificacion_y_matrices.xlsx). Los roles del equipo son independientes de los permisos de usuario descritos en seguridad. El material documental se elaboró con asistencia de herramientas.
+Las funciones son asignaciones propuestas. Product Owner coordina la secuencia de valor. Full Stack Developer es responsable técnico del diseño conceptual. Los cinco roles participan en las revisiones transversales según la matriz RACI. Los roles del equipo son independientes de los permisos de usuario descritos en seguridad. El material documental se elaboró con asistencia de herramientas.
 
 Los hitos de referencia son D15 para la especificación, D34 para el artefacto visual y D46 para verificación y entrega. Los días hábiles son relativos a D0. La presentación ejecutiva registra un presupuesto base documental de 203 665 MXN como escenario de planificación. La viabilidad técnica del diseño depende de validar contratos y degradación. La viabilidad económica del producto depende de demanda y costos de uso. La viabilidad operativa depende de hábitos de registro, soporte y validaciones especializadas.
 
-![Estructura de desglose del trabajo](../04_Direccion_del_Proyecto/DOC-032_EDT.png)
+### Hitos del plan
 
-[Abrir SVG a tamaño completo](../04_Direccion_del_Proyecto/DOC-032_EDT.svg).
-
-![Cronograma documental e hitos relativos](../04_Direccion_del_Proyecto/DOC-032_Gantt.png)
-
-[Abrir SVG a tamaño completo](../04_Direccion_del_Proyecto/DOC-032_Gantt.svg).
-
-![Organigrama de FitPilot](../04_Direccion_del_Proyecto/DOC-032_Organigrama.png)
-
-[Abrir SVG a tamaño completo](../04_Direccion_del_Proyecto/DOC-032_Organigrama.svg).
+| Día hábil relativo | Entregable |
+| --- | --- |
+| D15 | Cierre del paquete de especificación. |
+| D34 | Prototipo visual de referencia. |
+| D46 | Verificación y entrega documental previstas. |
 
 ## Riesgos, implantación futura y resultados esperados
 
 El registro conserva 18 riesgos con tratamiento inicial y residual. Las prioridades abarcan interpretación energética, recomendaciones de esfuerzo, contexto de IA, privacidad, autorización y consistencia documental. Antes de construir se propone confirmar mercado y elegibilidad, validar método y lenguaje con especialistas, revisar privacidad, accesibilidad y uso con participantes, y resolver presupuesto y aceptación. Los resultados de producto siguen sujetos a esas validaciones.
 
-![Mapa de exposición inicial de riesgos](../05_Gestion_de_Riesgos/DIA-501_Mapa_de_calor.png)
-
-[Abrir SVG a tamaño completo](../05_Gestion_de_Riesgos/DIA-501_Mapa_de_calor.svg).
-
 ## Cierre y próximos cortes
 
-El cierre v0.1 registra un expediente elaborado y pendiente de aceptación formal. El v0.2 reúne la especificación de producto, las vistas de diseño y una demostración de navegación. El siguiente corte puede incorporar la revisión de especialistas, los hallazgos con participantes y la edición nativa de Figma cuando haya acceso con permisos. La presentación ejecutiva y la demostración se conservan completas.
+El cierre v0.1 registra un expediente elaborado y pendiente de aceptación formal. El v0.2 reúne la especificación de producto, las vistas de diseño y una demostración de navegación. El siguiente corte puede incorporar la revisión de especialistas, los hallazgos con participantes y la edición nativa de Figma cuando haya acceso con permisos.
 
-- DOC-024 · Presentación ejecutiva · [PDF](../14_Presentacion_Ejecutiva/DOC-024_Presentacion_ejecutiva.pdf) · [PPTX editable](../14_Presentacion_Ejecutiva/DOC-024_Presentacion_ejecutiva.pptx).
-- DOC-025 · Presentación del prototipo · [PDF](../14_Presentacion_Ejecutiva/DOC-025_Presentacion_del_prototipo.pdf) · [PPTX editable](../14_Presentacion_Ejecutiva/DOC-025_Presentacion_del_prototipo.pptx).
-- [Expediente consolidado v0.1](../13_Cierre_del_Proyecto/EXPEDIENTE_CONSOLIDADO.pdf).
-- [Especificación de producto v0.2, 50 páginas](../../FitPilot.pdf#page=1).
-- [Diagramas de dirección en PDF](../04_Direccion_del_Proyecto/DOC-032_Diagramas_de_direccion.pdf).
+## Referencias
 
-## Documentos de proyecto incorporados
+- [INEGI · Práctica deportiva y ejercicio físico en México](https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/mopradef/mopradef2025_CP.pdf). Contexto para la investigación de mercado.
+- [Project Management Institute · Guía del PMBOK](https://www.pmi.org/es-419/standards/pmbok). Referencia para el acta de constitución y la planificación.
+- [ISO 31000 · Gestión del riesgo](https://www.iso.org/standard/31000). Referencia para valorar, tratar y dar seguimiento a riesgos.
+
+## Anexo de planificación
+
+<details>
+<summary>Documentos de proyecto incorporados</summary>
 
 ### DOC-002 · Acta de constitución y definición
-
-Edición original en [Word](../01_Inicio_del_Proyecto/DOC-002_Acta_de_constitucion.docx) y [PDF](../01_Inicio_del_Proyecto/DOC-002_Acta_de_constitucion.pdf).
 
 *DOC-002   ·   Versión 0.1   ·   2026-12-09   ·   Elaborado*
 
@@ -163,8 +152,6 @@ Project Management Institute (2021). 12 Principles of Project Management. Refere
 DOC-001 Control documental, DOC-003 Investigación y negocio, DOC-005 Plan maestro, DOC-030 Stakeholders y REGISTRO_SUPUESTOS.xlsx.
 
 ### DOC-003 · Investigación y análisis del negocio
-
-Edición original en [Word](../02_Investigacion_y_Negocio/DOC-003_Investigacion_y_negocio.docx) y [PDF](../02_Investigacion_y_Negocio/DOC-003_Investigacion_y_negocio.pdf).
 
 DOC-003  ·  v0.1  ·  9 de diciembre de 2026  
 Responsabilidad propuesta · Aozmar Azael Garcia Candela  
@@ -255,11 +242,7 @@ Estrategias FO: probar si un recorrido integrado aporta valor frente a herramien
 
 #### Procesos y roadmap
 
-![DIA-201_AS-IS](../02_Investigacion_y_Negocio/DIA-201_AS-IS.png)
-
 *Figura 1. DIA-201 · Vista AS-IS hipotética.*
-
-![DIA-202_TO-BE](../02_Investigacion_y_Negocio/DIA-202_TO-BE.png)
 
 *Figura 2. DIA-202 · Vista TO-BE con alternativa y confirmación.*
 
@@ -282,8 +265,6 @@ Fitbod. (2026). How Fitbod Creates Your Workout. https://help.fitbod.me/hc/en-us
 v0.1 · 9 de diciembre de 2026 · Emisión inicial para revisión. Elaboración documental asistida.
 
 ### DOC-005 · Plan maestro de dirección del proyecto
-
-Edición original en [Word](../04_Direccion_del_Proyecto/DOC-005_Plan_maestro_de_direccion.docx) y [PDF](../04_Direccion_del_Proyecto/DOC-005_Plan_maestro_de_direccion.pdf).
 
 *DOC-005   ·   Versión 0.1   ·   2026-12-09   ·   Elaborado*
 
@@ -355,8 +336,6 @@ Los anexos DOC-031 y DOC-032 documentan EDT, cronograma, viabilidad y dependenci
 
 ### DOC-006 · Plan integral de riesgos
 
-Edición original en [Word](../05_Gestion_de_Riesgos/DOC-006_Plan_de_riesgos.docx) y [PDF](../05_Gestion_de_Riesgos/DOC-006_Plan_de_riesgos.pdf).
-
 *Exposición, respuestas, señales y riesgos residuales de FitPilot.*
 
 | Control | Registro |
@@ -387,8 +366,6 @@ Para cada fila, establecer causa, evento y consecuencia. Estimar probabilidad e 
 La probabilidad residual estima el efecto de controles previstos. Se conserva la gravedad del daño cuando los controles reducen la ocurrencia, pero no cambian su consecuencia. No se presume mitigación efectiva sin evidencia.
 
 #### 03  Mapa inicial y riesgos prioritarios
-
-![DIA-501_Mapa_de_calor](../05_Gestion_de_Riesgos/DIA-501_Mapa_de_calor.png)
 
 *Figura 1 · DIA-501. Exposición inicial. El color se acompaña del valor calculado y los identificadores.*
 
@@ -433,8 +410,6 @@ ISO/IEC. (2023). 23894: Artificial intelligence — Guidance on risk management.
 Documentos relacionados. DOC-004, DOC-012, modelo de datos y fase de seguridad. Registro y matriz de mitigación en REGISTRO_RIESGOS.xlsx.
 
 ### DOC-023 · Informe final y propuesta de cierre documental
-
-Edición original en [Word](../13_Cierre_del_Proyecto/DOC-023_Cierre_documental.docx) y [PDF](../13_Cierre_del_Proyecto/DOC-023_Cierre_documental.pdf).
 
 DOC-023  ·  v0.1  ·  9 de diciembre de 2026  
 Responsabilidad propuesta · Alberto Getsemani Trejo Saucedo  
@@ -499,11 +474,14 @@ Acuerdo propuesto: recibir el expediente para revisión, comprobar criterios del
 
 v0.1 · 9 de diciembre de 2026 · Emisión inicial para revisión. Elaboración documental asistida.
 
-## Matrices de proyecto
+</details>
+
+<details>
+<summary>Matrices de proyecto</summary>
 
 ### Stakeholders, influencia y participación
 
-[Libro original](../01_Inicio_del_Proyecto/DOC-030_Stakeholders.xlsx).
+Libro original.
 
 #### Registro
 
@@ -539,7 +517,7 @@ v0.1 · 9 de diciembre de 2026 · Emisión inicial para revisión. Elaboración 
 
 ### Matrices de negocio
 
-[Libro original](../02_Investigacion_y_Negocio/MATRICES_DE_NEGOCIO.xlsx).
+Libro original.
 
 #### Competidores
 
@@ -567,7 +545,7 @@ v0.1 · 9 de diciembre de 2026 · Emisión inicial para revisión. Elaboración 
 
 ### Dirección, EDT, cronograma, RACI y presupuesto
 
-[Libro original](../04_Direccion_del_Proyecto/DOC-031_Planificacion_y_matrices.xlsx).
+Libro original.
 
 #### Cronograma
 
@@ -747,7 +725,7 @@ v0.1 · 9 de diciembre de 2026 · Emisión inicial para revisión. Elaboración 
 
 ### Registro, tratamiento y exposición de riesgos
 
-[Libro original](../05_Gestion_de_Riesgos/REGISTRO_RIESGOS.xlsx).
+Libro original.
 
 #### Registro
 
@@ -815,7 +793,10 @@ v0.1 · 9 de diciembre de 2026 · Emisión inicial para revisión. Elaboración 
 | 4 | Probable | Pérdida grave de integridad, accesibilidad o disponibilidad. |
 | 5 | Casi segura | Daño potencial a la salud, datos, derechos o viabilidad. |
 
-## Verificaciones anteriores del expediente
+</details>
+
+<details>
+<summary>Verificaciones anteriores del expediente</summary>
 
 ### Verificación de documentos de dirección
 
@@ -838,23 +819,25 @@ Corte v0.1 · 9 de diciembre de 2026 · Verificación documental realizada. Acep
 #### Integridad y formatos
 
 - Se abrieron y validaron los contenedores Office del corte mediante sus archivos ZIP y relaciones XML. Las hojas contienen registros y los PDF se abrieron y recorrieron por página. Se comprobaron PNG y SVG.
-- El [expediente consolidado](../13_Cierre_del_Proyecto/EXPEDIENTE_CONSOLIDADO.pdf) reúne DOC-001 a DOC-025 en 122 páginas, con 25 enlaces de portada y 26 marcadores. Incluye dos presentaciones. El [índice general](../INDICE_GENERAL.md) localiza también matrices, diagramas y prototipo independiente.
+- El expediente consolidado reúne DOC-001 a DOC-025 en 122 páginas, con 25 enlaces de portada y 26 marcadores. Incluye dos presentaciones. El índice general localiza también matrices, diagramas y prototipo independiente.
 - Se escanearon los formatos de salida. El árbol del expediente contiene DOCX, XLSX, PDF, PPTX, Markdown, PNG y SVG. Los diagramas vectoriales son recursos documentales.
 - Las 23 fuentes DOCX se sometieron a apertura y exportación documental. Los PDF entregados se revisaron con extracción de límites de texto y muestras renderizadas. Las salidas PowerPoint se verificaron en PDF. Los DOCX conservan texto editable y pueden paginarse de manera distinta según el visor.
 
 #### Trazabilidad
 
-- El [libro maestro](../03_Ingenieria_de_Requerimientos/MATRIZ_TRAZABILIDAD.xlsx) relaciona 22 RF/RNF con 31 criterios de aceptación y 31 casos diseñados. La hoja de estados visuales contiene referencias a las 51 pantallas y estados, con un requisito y caso de uso asociado.
-- La [matriz de riesgos](../05_Gestion_de_Riesgos/REGISTRO_RIESGOS.xlsx) contiene 18 riesgos. Se recalcularon en Excel los 36 valores iniciales y residuales. Los artefactos de dirección verificaron la duración de 46 días relativos y la estimación de 203 665 MXN mediante cálculo nativo y contraste independiente. La base económica es hipotética.
-- Las pruebas de calidad, seguridad y rendimiento del producto permanecen en estado diseñado. Consultar el [plan maestro](../11_Aseguramiento_de_Calidad/DOC-012_Plan_maestro_de_calidad_y_pruebas.pdf).
+- El libro maestro relaciona 22 RF/RNF con 31 criterios de aceptación y 31 casos diseñados. La hoja de estados visuales contiene referencias a las 51 pantallas y estados, con un requisito y caso de uso asociado.
+- La matriz de riesgos contiene 18 riesgos. Se recalcularon en Excel los 36 valores iniciales y residuales. Los artefactos de dirección verificaron la duración de 46 días relativos y la estimación de 203 665 MXN mediante cálculo nativo y contraste independiente. La base económica es hipotética.
+- Las pruebas de calidad, seguridad y rendimiento del producto permanecen en estado diseñado. Consultar el plan maestro.
 
 #### Diseño visual y manual de usuario
 
-- Se verificaron los 343 vínculos internos del [prototipo alternativo](../09_UX_UI/07_Prototipo/PROTOTIPO_NAVEGABLE.pdf). El expediente contiene 51 mockups y 14 wireframes. Se cotejaron 46 pasos del manual con rótulos y destinos y se midieron 8 pares de contraste de la muestra. Consultar la [auditoría visual](../09_UX_UI/09_Auditoria_Visual/AUDITORIA_VISUAL.md).
+- Se verificaron los 343 vínculos internos del prototipo alternativo. El expediente contiene 51 mockups y 14 wireframes. Se cotejaron 46 pasos del manual con rótulos y destinos y se midieron 8 pares de contraste de la muestra. Consultar la auditoría visual.
 - El MCP de Figma figuró configurado y reportó falta de sesión (`Not logged in`). La versión nativa editable, la prueba de navegación nativa y la validación con personas y tecnología asistiva siguen pendientes.
 
 #### Validación del expediente
 
 - México y el público adulto de 18 años o más son supuestos, sujetos a confirmación.
 - El método de estimación, los criterios deportivos, las políticas de privacidad y las recomendaciones de salud requieren evaluación especializada antes de una eventual implementación.
-- La auditoría verifica artefactos y relaciones documentales. Para la disposición de pendientes, responsables propuestos y aceptación, consultar [DOC-023](../13_Cierre_del_Proyecto/DOC-023_Cierre_documental.pdf).
+- La auditoría verifica artefactos y relaciones documentales. Para la disposición de pendientes, responsables propuestos y aceptación, consultar DOC-023.
+
+</details>
