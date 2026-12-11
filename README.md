@@ -2,7 +2,14 @@
 
 FitPilot es una propuesta de aplicación móvil para personas que entrenan de forma recreativa y tienen horarios cambiantes. Reúne el registro de actividad, una estimación del intervalo de calorías de mantenimiento y un plan semanal. La persona revisa cada ajuste antes de aplicarlo.
 
-**Estado:** diseño conceptual y planificación. La validación con personas usuarias y la aceptación formal están pendientes.
+**Estado:** MVP web disponible para pruebas locales. La validación con personas usuarias y la aceptación formal están pendientes.
+
+## Aplicación web
+
+El MVP usa Laravel, React y SQLite. Incluye registro de actividad, calorías orientativas, rutinas de casa y gimnasio, calendario semanal y entrenador con IA.
+
+- [Instalación y uso local](app-web/README.md)
+- [Descargar video del recorrido completo](demo/FitPilot-entrenamiento-casa-y-gimnasio.mp4?raw=true)
 
 ## Documentos
 
